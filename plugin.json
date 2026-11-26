@@ -1,0 +1,7 @@
+{
+  "name": "auto-title-zh",
+  "displayName": "自动中文标题 (Auto Title Chinese)",
+  "description": "新会话自动生成英文标题后，自动将其翻译为优雅得体的中文标题并更新",
+  "version": "1.0.0",
+  "author": "hhsw"
+}

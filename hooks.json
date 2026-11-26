@@ -1,0 +1,18 @@
+{
+  "auto-title-zh": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 ./auto-translate.py",
+        "timeout": 15
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 ./auto-translate.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
